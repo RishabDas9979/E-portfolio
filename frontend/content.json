@@ -1,0 +1,143 @@
+{
+  "name": "Rishab Das",
+  "initials": "RD",
+  "headline": "Upcoming graduate in AI Engineering",
+  "location": "Hyderabad, India",
+  "about": "B.Tech Computer Science student at IIIT Sri City (2023 to 2027) with skills in Python, Java, C and LLM application development, including RAG and agents. I want to apply them to real business problems and deliver practical value.",
+  "experience": [
+    {
+      "role": "AI/ML Intern",
+      "org": "Labmentix",
+      "place": "Remote",
+      "period": "Nov 2025 - May 2026",
+      "points": [
+        "Agentic AI Travel Planner: Built a LangChain tool-calling agent with conversation memory and tools for flights, hotels, places, weather and budget. Chained multi-step tool calls over external APIs and JSON data to generate budget-aware itineraries.",
+        "Aerial Object Classification (Bird vs. Drone): Built a classifier with a custom CNN and transfer learning, using OpenCV preprocessing and data augmentation. Evaluated it with precision, recall, F1 and a confusion matrix, and deployed a Streamlit app for live inference.",
+        "Real Estate Investment Advisor: Built classification and 5-year price regression models with Scikit-learn pipelines and hyperparameter tuning. Tracked experiments and model versions with MLflow, and served predictions through Streamlit."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "IIIT Sri City",
+      "degree": "B.Tech, Computer Science (CGPA 6.85)",
+      "period": "2023 - 2027"
+    },
+    {
+      "school": "FIITJEE Junior College, Hyderabad",
+      "degree": "12th TSBIE, 94%",
+      "period": "2021 - 2023"
+    },
+    {
+      "school": "Bharatiya Vidya Bhavan's Public School, Hyderabad",
+      "degree": "10th CBSE, 92%",
+      "period": "2011 - 2021"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Semantic Cache for LLM Apps",
+      "tag": "Personal project",
+      "description": "Serves stored LLM responses to paraphrased queries using embedding similarity. Avoided about 46% of repeat-intent LLM calls at 0% false positives on a paraphrase set.",
+      "stack": [
+        "Python",
+        "NumPy",
+        "FastAPI",
+        "pytest"
+      ],
+      "link": "https://github.com/RishabDas9979/Semantic_Cache"
+    },
+    {
+      "name": "Docs Q&A with Citations",
+      "tag": "Personal project",
+      "description": "Chat with PDF and Markdown files using hybrid retrieval. Every answer cites its source chunk, file and page. Runs fully local.",
+      "stack": [
+        "Python",
+        "LlamaIndex",
+        "Qdrant",
+        "Streamlit",
+        "Docker"
+      ],
+      "link": "https://github.com/RishabDas9979/Docs_QnA_Citations"
+    },
+    {
+      "name": "AI Data Analyst",
+      "tag": "Personal project",
+      "description": "Turns plain-English questions into pandas code behind a safety check, auto-cleans CSV, Excel and JSON files, and charts trends.",
+      "stack": [
+        "Python",
+        "pandas",
+        "Streamlit",
+        "Claude API"
+      ],
+      "link": "https://github.com/RishabDas9979/AI-Data-Analyst"
+    },
+    {
+      "name": "Agentic AI Travel Planner",
+      "tag": "Labmentix",
+      "description": "Built a LangChain tool-calling agent with conversation memory and tools for flights, hotels, places, weather and budget.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "MongoDB"
+      ],
+      "link": ""
+    },
+    {
+      "name": "Aerial Object Classification (Bird vs. Drone)",
+      "tag": "Labmentix",
+      "description": "Built a classifier with a custom CNN and transfer learning, using OpenCV preprocessing and data augmentation.",
+      "stack": [
+        "Python",
+        "TensorFlow",
+        "Keras",
+        "OpenCV",
+        "Streamlit"
+      ],
+      "link": ""
+    },
+    {
+      "name": "Real Estate Investment Advisor",
+      "tag": "Labmentix",
+      "description": "Built classification and 5-year price regression models with Scikit-learn pipelines and hyperparameter tuning.",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "MLflow",
+        "Streamlit"
+      ],
+      "link": ""
+    }
+  ],
+  "skills": [
+    "Python",
+    "Java",
+    "C",
+    "RAG",
+    "Agents",
+    "LangChain",
+    "LangGraph",
+    "LlamaIndex",
+    "MCP",
+    "Qdrant",
+    "FastAPI",
+    "Docker",
+    "PyTorch",
+    "TensorFlow",
+    "Scikit-learn",
+    "MLflow"
+  ],
+  "links": {
+    "github": "https://github.com/RishabDas9979",
+    "linkedin": "https://www.linkedin.com/in/rishab-das-9989182ab",
+    "email": "rishabdas339@gmail.com",
+    "resume": "resume.pdf"
+  },
+  "suggestions": [
+    "What has Rishab built?",
+    "Tell me about the internship",
+    "What is Rishab studying?",
+    "How can I get in touch?"
+  ],
+  "clockTimezone": ""
+}

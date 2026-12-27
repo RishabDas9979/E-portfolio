@@ -196,8 +196,8 @@ function createDesktop(root, data) {
     experience: () => `<div class="page"><h4>Work</h4>${work()}<h4>Education</h4>${study()}</div>`,
     resume: () =>
       links.resume
-        ? `<div class="page"><h2>${esc(content.name)}</h2><p class="sub">${esc(content.headline)}</p>
-            <div class="actions">${out(links.download || assets + links.resume, "Download resume (PDF)")}${out(assets + links.resume, "Open in a new tab")}</div></div>`
+        ? `<div class="pdf-bar">${out(links.download || assets + links.resume, "Download resume (PDF)")}${out(assets + links.resume, "Open in a new tab")}</div>
+            <div class="resume-pages">${(content.resume_pages || []).map((src, i) => `<img src="${src}" alt="Resume page ${i + 1}">`).join("")}</div>`
         : `<div class="page"><h2>${esc(content.name)}</h2><p class="sub">${esc(content.headline)}</p>
             <h4>Work</h4>${work()}<h4>Education</h4>${study()}
             <h4>Projects</h4><ul class="timeline">${(content.projects || []).map((p) => `<li><h3>${esc(p.name)}</h3><p class="sub">${esc(p.tag)}</p></li>`).join("")}</ul></div>`,

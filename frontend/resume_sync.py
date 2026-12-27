@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import base64
+import io
 import json
 import shutil
 import traceback
@@ -19,6 +21,20 @@ def _parsed_resume(url: str, modified: float) -> dict:
     response = requests.get(url, timeout=90)
     response.raise_for_status()
     return response.json()
+
+
+@st.cache_data(show_spinner=False)
+def _page_images(path: str, modified: float) -> list[str]:
+    """The PDF's pages as JPEG data URLs, because Chrome won't show a PDF inside the app."""
+    import pypdfium2
+
+    pages = []
+    with pypdfium2.PdfDocument(path) as pdf:
+        for page in pdf:
+            buffer = io.BytesIO()
+            page.render(scale=2).to_pil().convert("RGB").save(buffer, "JPEG", quality=88)
+            pages.append("data:image/jpeg;base64," + base64.b64encode(buffer.getvalue()).decode())
+    return pages
 
 
 def _known(text: str, entries: list[dict], key: str) -> dict | None:
@@ -50,6 +66,10 @@ def site_content(root: Path) -> dict:
     if not copy.is_file() or copy.stat().st_mtime != modified:
         shutil.copy2(source, copy)
     content["links"]["resume"] = "resume.pdf"
+    try:
+        content["resume_pages"] = _page_images(str(source), modified)
+    except Exception:
+        traceback.print_exc()  # no preview, the download link still works
 
     chat_url = backend._setting("BACKEND_URL") or backend.DEFAULT_URL
     base = chat_url.rsplit("/", 1)[0]

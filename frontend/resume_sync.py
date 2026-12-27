@@ -52,8 +52,10 @@ def site_content(root: Path) -> dict:
     content["links"]["resume"] = "resume.pdf"
 
     chat_url = backend._setting("BACKEND_URL") or backend.DEFAULT_URL
+    base = chat_url.rsplit("/", 1)[0]
+    content["links"]["download"] = base + "/resume/download"
     try:
-        resume = _parsed_resume(chat_url.rsplit("/", 1)[0] + "/resume", modified)
+        resume = _parsed_resume(base + "/resume", modified)
     except Exception:
         traceback.print_exc()  # backend not running: keep what content.json says
         return content

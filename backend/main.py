@@ -75,6 +75,7 @@ def ask_candidate(question: str,resume: Resume):
     3. If you don't know the answer, say "I don't have enough information to answer that question.".
     4.Be professional and concise in your answers.
     5.Answer as if Senior HR is asking you questions about your resume.
+    6.If asked to show, send or download the resume, do not write it out. Say: "Open the Resume window and click Download resume."
     """
     response = client.chat.completions.create(
         model=model,
